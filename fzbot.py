@@ -89,21 +89,21 @@ REQUIRED_BOXES = [
 
 # Danh sách API game
 API_URLS = {
-    "sun_tx": "https://leaf-reflect-disco-baker.trycloudflare.com/sunwintx",
-    "hit_tx": "https://leaf-reflect-disco-baker.trycloudflare.com/hitclubtx",
-    "hit_md5": "https://leaf-reflect-disco-baker.trycloudflare.com/hitclubmd5",
-    "b52_tx": "https://leaf-reflect-disco-baker.trycloudflare.com/b52tx",
-    "b52_md5": "https://leaf-reflect-disco-baker.trycloudflare.com/b52md5",
-    "betvip_tx": "https://leaf-reflect-disco-baker.trycloudflare.com/betviptx",
-    "betvip_md5": "https://leaf-reflect-disco-baker.trycloudflare.com/betvipmd5",
-    "xd88_tx": "https://leaf-reflect-disco-baker.trycloudflare.com/xocdia88tx",
-    "xd88_md5": "https://leaf-reflect-disco-baker.trycloudflare.com/xocdia88md5",
-    "lc79_tx": "https://leaf-reflect-disco-baker.trycloudflare.com/lc79tx",
-    "lc79_md5": "https://leaf-reflect-disco-baker.trycloudflare.com/lc79md5",
-    "g68_hu": "https://leaf-reflect-disco-baker.trycloudflare.com/68gbbnxanh",
-    "g68_md5": "https://leaf-reflect-disco-baker.trycloudflare.com/68gbbnmd5",
-    "max789_tx": "https://leaf-reflect-disco-baker.trycloudflare.com/max789tx",
-    "max789_md5": "https://leaf-reflect-disco-baker.trycloudflare.com/max789md5",
+    "sun_tx": "http://163.61.182.4:7777/sun/taixiu?key=C17Tools-B0611A985D257D148271088BE6CDC620",
+    "hit_tx": "http://163.61.182.4:7777/hit/hu?key=C17Tools-B0611A985D257D148271088BE6CDC620",
+    "hit_md5": "http://163.61.182.4:7777/hit/md5?key=C17Tools-B0611A985D257D148271088BE6CDC620",
+    "b52_tx": "",
+    "b52_md5": "",
+    "betvip_tx": "http://163.61.182.4:7777/betvip/taixiu?key=C17Tools-B0611A985D257D148271088BE6CDC620",
+    "betvip_md5": "http://163.61.182.4:7777/betvip/md5?key=C17Tools-B0611A985D257D148271088BE6CDC620",
+    "xd88_tx": "",
+    "xd88_md5": "",
+    "lc79_tx": "http://163.61.182.4:7777/lc79?key=C17Tools-B0611A985D257D148271088BE6CDC620",
+    "lc79_md5": "http://163.61.182.4:7777/max789/md5?key=C17Tools-B0611A985D257D148271088BE6CDC620",
+    "g68_hu": "",
+    "g68_md5": "",
+    "max789_tx": "",
+    "max789_md5": "",
 }
 
 EMOJI_MAP = {
