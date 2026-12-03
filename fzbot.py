@@ -87,23 +87,21 @@ REQUIRED_BOXES = [
     {"name": "Kênh Check Bill FZ Team", "url": CHANNEL_BILL, "chat_id": None, "require_admin_check": True},
 ]
 
-# Danh sách API game
+# Danh sách API game mới (chỉ giữ các cổng & bàn có API)
 API_URLS = {
-    "sun_tx": "http://163.61.182.4:7777/sun/taixiu?key=C17Tools-B0611A985D257D148271088BE6CDC620",
-    "hit_tx": "http://163.61.182.4:7777/hit/hu?key=C17Tools-B0611A985D257D148271088BE6CDC620",
-    "hit_md5": "http://163.61.182.4:7777/hit/md5?key=C17Tools-B0611A985D257D148271088BE6CDC620",
-    "b52_tx": "",
-    "b52_md5": "",
-    "betvip_tx": "http://163.61.182.4:7777/betvip/taixiu?key=C17Tools-B0611A985D257D148271088BE6CDC620",
-    "betvip_md5": "http://163.61.182.4:7777/betvip/md5?key=C17Tools-B0611A985D257D148271088BE6CDC620",
-    "xd88_tx": "",
-    "xd88_md5": "",
-    "lc79_tx": "http://163.61.182.4:7777/lc79?key=C17Tools-B0611A985D257D148271088BE6CDC620",
-    "lc79_md5": "http://163.61.182.4:7777/max789/md5?key=C17Tools-B0611A985D257D148271088BE6CDC620",
-    "g68_hu": "",
-    "g68_md5": "",
-    "max789_tx": "",
-    "max789_md5": "",
+    "789_tx": "http://163.61.182.4:7777/789/taixiu?key=C17Tools-BC144D4C1E6002C1C91131FFAE151806",
+    "789_sb": "http://163.61.182.4:7777/789/sicbo?key=C17Tools-BC144D4C1E6002C1C91131FFAE151806",
+    "sun_tx": "http://163.61.182.4:7777/sun/taixiu?key=C17Tools-BC144D4C1E6002C1C91131FFAE151806",
+    "hit_hu": "http://163.61.182.4:7777/hit/hu?key=C17Tools-BC144D4C1E6002C1C91131FFAE151806",
+    "hit_md5": "http://163.61.182.4:7777/hit/md5?key=C17Tools-BC144D4C1E6002C1C91131FFAE151806",
+    "betvip_tx": "http://163.61.182.4:7777/betvip?key=C17Tools-BC144D4C1E6002C1C91131FFAE151806",
+    "betvip_md5": "http://163.61.182.4:7777/betvip/md5?key=C17Tools-BC144D4C1E6002C1C91131FFAE151806",
+    "b52_tx": "http://163.61.182.4:7777/b52/taixiu?key=C17Tools-BC144D4C1E6002C1C91131FFAE151806",
+    "b52_sb": "http://163.61.182.4:7777/b52/sicbo?key=C17Tools-BC144D4C1E6002C1C91131FFAE151806",
+    "lc79_hu": "http://163.61.182.4:7777/lc79/hu?key=C17Tools-BC144D4C1E6002C1C91131FFAE151806",
+    "lc79_md5": "http://163.61.182.4:7777/lc79/md5?key=C17Tools-BC144D4C1E6002C1C91131FFAE151806",
+    "sunhot_tx": "http://163.61.182.4:7777/sunhot/taixiu?key=C17Tools-BC144D4C1E6002C1C91131FFAE151806",
+    "bcr_vh11": "https://jjjjbcrsexxy-1.onrender.com/api/bcrvh11",
 }
 
 EMOJI_MAP = {
@@ -131,7 +129,7 @@ EMOJI_MAP = {
     "check": "6282757029073265526",
     "cross": "6187956445036682670",
     "game68": "6282892088614856711",
-    "club789": "6161305782122980113",
+    "club789": "6283069706987381126",
     "go88": "6282946544505202249",
     "sumclub": "6282887140812532517",
     "tx_md5": "6282907829669994559",
@@ -147,6 +145,10 @@ EMOJI_MAP = {
     "cash": "6282581652673667827",
     "fire": "6282779899774117162",
     "sunwin": "6282567672555120082",
+    "sunhot": "6282567672555120082",
+    "baccarat": "6284984119940097124",
+    "player": "5947560906366915287",
+    "banker": "5433730264821933722",
     "hitclub": "6283010225985300164",
     "b52_logo": "6282887140812532517",
     "betvip_logo": "6282946544505202249",
@@ -158,21 +160,19 @@ EMOJI_MAP = {
 }
 
 GAME_MAP_NAME = {
+    "789_tx": "789CLUB TÀI XỈU",
+    "789_sb": "789CLUB SICBO",
     "sun_tx": "SUNWIN TÀI XỈU",
-    "hit_tx": "HITCLUB TÀI XỈU",
+    "hit_hu": "HITCLUB HŨ",
     "hit_md5": "HITCLUB MD5",
-    "b52_tx": "B52 TÀI XỈU",
-    "b52_md5": "B52 MD5",
     "betvip_tx": "BETVIP TÀI XỈU",
     "betvip_md5": "BETVIP MD5",
-    "xd88_tx": "XOCDIA88 TÀI XỈU",
-    "xd88_md5": "XOCDIA88 MD5",
-    "lc79_tx": "LC79 TÀI XỈU",
+    "b52_tx": "B52 TÀI XỈU",
+    "b52_sb": "B52 SICBO",
+    "lc79_hu": "LC79 HŨ",
     "lc79_md5": "LC79 MD5",
-    "g68_hu": "GAME 68 HŨ",
-    "g68_md5": "GAME 68 MD5",
-    "max789_tx": "MAX789 TÀI XỈU",
-    "max789_md5": "MAX789 MD5",
+    "sunhot_tx": "SUNHOT TÀI XỈU",
+    "bcr_vh11": "BACCARAT VH11",
 }
 
 KEY_PACKAGES = {
@@ -227,14 +227,16 @@ E_FIRE = ce("fire", "🔥")
 E_WIN = '<tg-emoji emoji-id="6282961933373024331">✔️</tg-emoji>'
 E_LOSE = '<tg-emoji emoji-id="6282757029073265526">❌</tg-emoji>'
 
+E_789 = ce("club789", "🎮")
 E_SUNWIN = ce("sunwin", "☀️")
+E_SUNHOT = ce("sunhot", "🎮")
+E_BACCARAT = ce("baccarat", "🎮")
+E_PLAYER = ce("player", "⭕")
+E_BANKER = ce("banker", "🔵")
 E_HITCLUB = ce("hitclub", "🎰")
 E_B52 = ce("b52_logo", "🃏")
 E_BETVIP = ce("betvip_logo", "🏆")
 E_LC79 = ce("lc79_logo", "💎")
-E_XD88 = ce("xd88_logo", "🍀")
-E_GAME68 = ce("game68", "🎮")
-E_MAX789 = ce("club789", "🎮")
 
 E_TABLE_TX = ce("table_tx", "🎮")
 E_TABLE_MD5 = ce("table_md5", "🎮")
@@ -266,6 +268,10 @@ async def safe_edit_or_send(q, text, reply_markup=None, parse_mode="HTML"):
 
 
 def _game_emoji(api_key):
+    if api_key.startswith("789"):
+        return E_789
+    if api_key.startswith("sunhot"):
+        return E_SUNHOT
     if api_key.startswith("sun"):
         return E_SUNWIN
     if api_key.startswith("hit"):
@@ -276,12 +282,8 @@ def _game_emoji(api_key):
         return E_BETVIP
     if api_key.startswith("lc79"):
         return E_LC79
-    if api_key.startswith("xd88"):
-        return E_XD88
-    if api_key.startswith("g68"):
-        return E_GAME68
-    if api_key.startswith("max789"):
-        return E_MAX789
+    if api_key.startswith("bcr"):
+        return E_BACCARAT
     return E_GAME
 
 
@@ -290,7 +292,26 @@ def _table_emoji(api_key):
         return E_TABLE_SB
     if api_key.endswith("_md5"):
         return E_TABLE_MD5
+    if api_key.startswith("bcr"):
+        return E_BACCARAT
     return E_TABLE_TX
+
+
+def _format_baccarat_prediction(pred_choice, api_key=""):
+    raw_choice = (pred_choice or "-").strip()
+    norm = raw_choice.upper()
+    is_bcr_choice = api_key.startswith("bcr") or norm in (
+        "PLAYER", "BANKER", "TIE", "CON", "CÁI", "CAI", "HÒA", "HOA",
+        "TAY CON", "NHÀ CÁI", "NHA CAI",
+    )
+    if not is_bcr_choice:
+        return f"<code>{raw_choice or '-'}</code>"
+
+    if "PLAYER" in norm or norm in ("P", "CON", "TAY CON"):
+        return f"{E_PLAYER} <b>{norm}</b> {E_PLAYER}"
+    if "BANKER" in norm or norm in ("B", "CÁI", "CAI", "NHÀ CÁI", "NHA CAI"):
+        return f"{E_BANKER} <b>{norm}</b> {E_BANKER}"
+    return f"{E_BACCARAT} <b>{norm}</b> {E_BACCARAT}"
 
 
 def _mask_key_for_bill(key_str):
@@ -367,7 +388,6 @@ def init_datakey_file():
             "history": [],
             "deposits": {},
             "giftcodes": {},
-            "game_history": {},
             "deposit_requests": {},
             "free_key_requests": {},
             "sub_admins": [int(ADMIN_ID)],
@@ -402,7 +422,6 @@ def load_datakey():
             "history": [],
             "deposits": {},
             "giftcodes": {},
-            "game_history": {},
             "deposit_requests": {},
             "free_key_requests": {},
             "sub_admins": [int(ADMIN_ID)],
@@ -419,15 +438,36 @@ def load_datakey():
         return ensure_admin_owner(data)
 
 
-def is_admin(user_id, data=None):
+def is_owner(user_id, data=None):
     if not user_id:
         return False
     uid_int = int(user_id)
     if uid_int == int(ADMIN_ID):
         return True
+    if data is not None and data.get("owner_id") and uid_int == int(data["owner_id"]):
+        return True
+    return False
+
+
+def is_admin(user_id, data=None):
+    if not user_id:
+        return False
+    uid_int = int(user_id)
+    if is_owner(uid_int, data):
+        return True
     if data is None:
         data = load_datakey()
     return uid_int in [int(x) for x in data.get("sub_admins", [])]
+
+
+def get_role_label(user_id, user_record=None, data=None):
+    if is_owner(user_id, data):
+        return "CHỦ BOT"
+    if is_admin(user_id, data):
+        return "ADMIN PHỤ"
+    if is_key_active(user_record, user_id, data):
+        return "THÀNH VIÊN VIP"
+    return "THÀNH VIÊN"
 
 
 def get_admin_recipients(data):
@@ -517,24 +557,21 @@ def is_key_active(user_record, user_id=None, data=None):
     return exp is not None and get_hanoi_time() < exp
 
 
-def _normalize_kq(v):
+def _normalize_outcome(v, is_baccarat=False):
     if not v:
         return None
     s = str(v).strip().upper()
-    if "TAI" in s or "TÀI" in s:
-        return "Tài"
-    if "XIU" in s or "XỈU" in s:
-        return "Xỉu"
-    return None
-
-
-def _normalize_pred(v):
-    kq = _normalize_kq(v)
-    if kq:
-        return kq.upper()
-    if not v:
-        return None
-    s = str(v).strip().upper()
+    if is_baccarat or any(x in s for x in ("PLAYER", "BANKER", "TIE", "CON", "CÁI", "CAI", "HÒA", "HOA")):
+        if "PLAYER" in s or s in ("P", "CON", "TAY CON"):
+            return "PLAYER"
+        if "BANKER" in s or s in ("B", "CÁI", "CAI", "NHÀ CÁI", "NHA CAI"):
+            return "BANKER"
+        if "TIE" in s or s in ("T", "HÒA", "HOA"):
+            return "TIE"
+    if "TAI" in s or "TÀI" in s or s == "T":
+        return "TÀI"
+    if "XIU" in s or "XỈU" in s or s == "X":
+        return "XỈU"
     return s if s else None
 
 
@@ -543,207 +580,6 @@ def _clean_session_code(val):
         return None
     s = str(val).strip().lstrip("#")
     return s if s else None
-
-
-def _parse_api_history_items(raw_data):
-    if not isinstance(raw_data, dict):
-        return []
-
-    candidates = None
-    for k in (
-        "lich_su", "lich_su_du_doan", "lich_su_phien", "history",
-        "recent_history", "last_50", "ket_qua_50_phien", "list", "items",
-    ):
-        val = raw_data.get(k)
-        if isinstance(val, list) and val:
-            candidates = val
-            break
-
-    if candidates is None and isinstance(raw_data.get("data"), list):
-        candidates = raw_data.get("data")
-
-    if not candidates:
-        return []
-
-    parsed = []
-    for idx, item in enumerate(candidates):
-        if isinstance(item, dict):
-            phien = _clean_session_code(
-                item.get("phien") or item.get("Phien") or item.get("session") or item.get("id") or f"auto_{idx}"
-            )
-            pred_raw = item.get("du_doan") or item.get("Du_doan") or item.get("pred") or item.get("chon")
-            kq_raw = item.get("ket_qua") or item.get("Ket_qua") or item.get("result") or item.get("kq")
-            status_raw = (
-                item.get("trang_thai") or item.get("Trang_thai") or item.get("status")
-                or item.get("danh_gia") or item.get("ket_qua_du_doan")
-            )
-            win_flag = item.get("win") if "win" in item else item.get("is_win")
-            if win_flag is None and "dung" in item:
-                win_flag = item.get("dung")
-
-            pred_norm = _normalize_pred(pred_raw)
-            kq_norm = _normalize_kq(kq_raw)
-
-            status = None
-            if isinstance(win_flag, bool):
-                status = "ĐÚNG" if win_flag else "SAI"
-            elif status_raw is not None:
-                st_up = str(status_raw).strip().upper()
-                if any(x in st_up for x in ("WIN", "ĐÚNG", "DUNG", "TRUE", "THẮNG", "THANG", "1", "OK", "✓", "✔")):
-                    status = "ĐÚNG"
-                elif any(x in st_up for x in ("LOSE", "SAI", "FALSE", "THUA", "0", "MISS", "✗", "✘", "❌")):
-                    status = "SAI"
-
-            if not status and pred_norm and kq_norm:
-                status = "ĐÚNG" if pred_norm == kq_norm.upper() else "SAI"
-
-            if status in ("ĐÚNG", "SAI"):
-                parsed.append({"phien": str(phien), "pred": pred_norm, "ket_qua": kq_norm, "status": status})
-        elif isinstance(item, str):
-            st_up = item.strip().upper()
-            if st_up in ("W", "WIN", "ĐÚNG", "DUNG", "T", "1", "✓", "✔"):
-                parsed.append({"phien": f"str_{idx}", "pred": None, "ket_qua": None, "status": "ĐÚNG"})
-            elif st_up in ("L", "LOSE", "SAI", "THUA", "F", "0", "✗", "✘", "❌"):
-                parsed.append({"phien": f"str_{idx}", "pred": None, "ket_qua": None, "status": "SAI"})
-
-    return parsed[-50:]
-
-
-def _extract_direct_50_counts(raw_data):
-    if not isinstance(raw_data, dict):
-        return None
-    w = None
-    l = None
-    for wk in ("dung_50", "win_50", "so_phien_dung", "thang_50", "thang", "win", "dung"):
-        if raw_data.get(wk) is not None and str(raw_data.get(wk)).isdigit():
-            w = int(raw_data.get(wk))
-            break
-    for lk in ("sai_50", "lose_50", "so_phien_sai", "thua_50", "thua", "lose", "sai"):
-        if raw_data.get(lk) is not None and str(raw_data.get(lk)).isdigit():
-            l = int(raw_data.get(lk))
-            break
-    if w is not None and l is not None:
-        total = w + l
-        if total > 50 and total > 0:
-            w = round(w * 50 / total)
-            l = 50 - w
-        return w, l
-    return None
-
-
-def sync_api_history_50(game_key, api_items=None, direct_counts=None):
-    data = load_datakey()
-    hist = data.setdefault("game_history", {}).setdefault(game_key, [])
-    changed = False
-
-    if api_items:
-        by_phien = {str(x.get("phien")): x for x in hist if x.get("phien")}
-        for item in api_items:
-            p = str(item.get("phien"))
-            if not p:
-                continue
-            if p in by_phien:
-                ex = by_phien[p]
-                if item.get("pred") and not ex.get("pred"):
-                    ex["pred"] = item["pred"]
-                    changed = True
-                if item.get("ket_qua") and not ex.get("ket_qua"):
-                    ex["ket_qua"] = item["ket_qua"]
-                    changed = True
-                if item.get("status") in ("ĐÚNG", "SAI") and ex.get("status") != item["status"]:
-                    ex["status"] = item["status"]
-                    changed = True
-            else:
-                rec = {
-                    "phien": p,
-                    "ket_qua": item.get("ket_qua"),
-                    "pred": item.get("pred"),
-                    "status": item.get("status"),
-                    "time": get_hanoi_time().isoformat(),
-                }
-                hist.append(rec)
-                by_phien[p] = rec
-                changed = True
-
-    if len(hist) > 200:
-        del hist[:-200]
-        changed = True
-
-    if changed:
-        save_datakey(data)
-
-    if direct_counts is not None:
-        w, l = direct_counts
-        return w, l, w + l
-
-    if api_items:
-        settled_api = [x for x in api_items if x.get("status") in ("ĐÚNG", "SAI")][-50:]
-        if settled_api:
-            win_50 = sum(1 for x in settled_api if x.get("status") == "ĐÚNG")
-            lose_50 = sum(1 for x in settled_api if x.get("status") == "SAI")
-            return win_50, lose_50, len(settled_api)
-
-    settled = [x for x in hist if x.get("status") in ("ĐÚNG", "SAI")][-50:]
-    if settled:
-        win_50 = sum(1 for x in settled if x.get("status") == "ĐÚNG")
-        lose_50 = sum(1 for x in settled if x.get("status") == "SAI")
-        return win_50, lose_50, len(settled)
-
-    return 0, 0, 0
-
-
-def get_50_window_stats(game_key, data=None):
-    if data is None:
-        data = load_datakey()
-    hist = data.get("game_history", {}).get(game_key, [])
-    settled = [x for x in hist if x.get("status") in ("ĐÚNG", "SAI")][-50:]
-    win_50 = sum(1 for x in settled if x.get("status") == "ĐÚNG")
-    lose_50 = sum(1 for x in settled if x.get("status") == "SAI")
-    return win_50, lose_50, len(settled)
-
-
-def record_result(game_key, phien, ket_qua, pred=None):
-    if not phien:
-        return
-    data = load_datakey()
-    hist = data.setdefault("game_history", {}).setdefault(game_key, [])
-    kq_norm = _normalize_kq(ket_qua)
-    pred_norm = _normalize_pred(pred)
-    for entry in hist:
-        if entry["phien"] == phien:
-            if pred_norm and not entry.get("pred"):
-                entry["pred"] = pred_norm
-            if kq_norm:
-                entry["ket_qua"] = kq_norm
-                if entry.get("pred"):
-                    entry["status"] = "ĐÚNG" if _normalize_pred(entry["pred"]) == kq_norm.upper() else "SAI"
-            save_datakey(data)
-            return
-    rec = {
-        "phien": phien,
-        "ket_qua": kq_norm,
-        "pred": pred_norm,
-        "status": None,
-        "time": get_hanoi_time().isoformat(),
-    }
-    if pred_norm and kq_norm:
-        rec["status"] = "ĐÚNG" if pred_norm == kq_norm.upper() else "SAI"
-    hist.append(rec)
-    if len(hist) > 200:
-        hist.pop(0)
-    save_datakey(data)
-
-
-def _extract_chat_target(box):
-    cid = box.get("chat_id")
-    if cid not in (None, "", 0):
-        return cid
-    url = (box.get("url") or "").strip()
-    if url.startswith("https://t.me/") and "/+" not in url and "/c/" not in url:
-        handle = url.split("https://t.me/", 1)[1].strip("/").split("/")[0]
-        if handle and not handle.startswith("joinchat"):
-            return f"@{handle}"
-    return None
 
 
 async def check_3box_membership(bot, user_id):
@@ -847,17 +683,19 @@ def build_main_header(user, u, data=None):
     uid = str(user.id)
     name = user.first_name or "Vô Danh"
     username = f"@{user.username}" if user.username else "Không có"
-    if is_key_active(u, user.id, data):
-        if is_admin(user.id, data) and not u.get("key_expires"):
-            role_label = "CHỦ BOT / ADMIN CHÍNH" if int(user.id) == int(ADMIN_ID) else "ADMIN PHỤ"
-            key_status = f"{E_CROWN} <b>{role_label} VIP VĨNH VIỄN</b>"
-        else:
-            exp = parse_hanoi_time(u["key_expires"])
-            key_status = f"{E_CROWN} <b>VIP tới {exp.strftime('%d/%m/%Y %H:%M')}</b>"
+    role_title = get_role_label(user.id, u, data)
+
+    if is_owner(user.id, data):
+        vip_status = f"{E_CROWN} <b>CHỦ BOT (QUYỀN CAO NHẤT - VĨNH VIỄN)</b>"
+    elif is_admin(user.id, data):
+        vip_status = f"{E_GEAR} <b>ADMIN PHỤ (VIP VĨNH VIỄN)</b>"
+    elif is_key_active(u, user.id, data):
+        exp = parse_hanoi_time(u["key_expires"])
+        vip_status = f"{E_CROWN} <b>VIP tới {exp.strftime('%d/%m/%Y %H:%M')}</b>"
     elif u.get("key_expires"):
-        key_status = f"{E_CROSS} <b>Đã hết hạn</b>"
+        vip_status = f"{E_CROSS} <b>Đã hết hạn</b>"
     else:
-        key_status = f"{E_SPIN} <b>Chưa kích hoạt</b>"
+        vip_status = f"{E_SPIN} <b>Chưa kích hoạt</b>"
 
     return (
         f"{E_CROWN} <b>BOT DOP SACH TIEN CUA NHA CAI</b> {E_FIRE}\n"
@@ -866,8 +704,9 @@ def build_main_header(user, u, data=None):
         f"{E_PARTY} <b>Xin chào:</b> <b>{name}</b>\n"
         f"{E_PIN} <b>ID:</b> <code>{uid}</code>\n"
         f"{E_CLIP} <b>Nick:</b> {username}\n"
+        f"{E_CROWN} <b>Chức vụ:</b> <b>{role_title}</b>\n"
         f"{E_MONEY} <b>Số dư:</b> <code>{u.get('balance', 0):,}đ</code> {E_CASH}\n"
-        f"{E_CROWN} <b>KEY VIP:</b> {key_status}\n"
+        f"{E_BOLT} <b>Trạng thái VIP:</b> {vip_status}\n"
         f"━━━━━━━━━━━━━━━━━━━━\n"
         f"{E_BELL} <b>KÊNH THÔNG BÁO:</b> {CHANNEL_THONG_BAO}\n"
         f"{E_MEGA} <b>NHÓM CHAT:</b> {CHANNEL_CHAT}\n"
@@ -878,7 +717,23 @@ def build_main_header(user, u, data=None):
     )
 
 
-def _resolve_session_pair(raw_prev, raw_pred, shift=-1):
+EARLY_1_SESSION_PREFIXES = ("789_", "sunhot_", "b52_", "lc79_", "hit_")
+
+BACCARAT_TABLES = [
+    "C01", "C02", "C03", "C04", "C05", "C06", "C07", "C08", "C09", "C10",
+    "C11", "C12", "C13", "C14", "C17", "C18", "C19", "C20", "C21", "C22",
+    "11", "12", "13", "14", "15",
+]
+
+
+def _get_game_display_name(api_key):
+    if api_key.startswith("bcr_table_"):
+        tbl = api_key.split("bcr_table_", 1)[1].upper()
+        return f"BACCARAT BÀN {tbl}"
+    return GAME_MAP_NAME.get(api_key, api_key.upper())
+
+
+def _resolve_session_pair(raw_prev, raw_pred, tool_type=""):
     prev_s = _clean_session_code(raw_prev)
     pred_s = _clean_session_code(raw_pred)
 
@@ -886,63 +741,127 @@ def _resolve_session_pair(raw_prev, raw_pred, shift=-1):
         p_int = int(prev_s)
         n_int = int(pred_s)
         if n_int == p_int + 1:
-            pass
+            base_prev, base_pred = p_int, n_int
         elif p_int == n_int + 1:
-            prev_s, pred_s = str(n_int), str(p_int)
+            base_prev, base_pred = n_int, p_int
         else:
-            prev_s, pred_s = str(p_int), str(p_int + 1)
-
-        if shift and int(prev_s) + shift > 0:
-            prev_s = str(int(prev_s) + shift)
-            pred_s = str(int(prev_s) + 1)
+            base_prev, base_pred = p_int, p_int + 1
+    elif prev_s and prev_s.isdigit():
+        p_val = int(prev_s)
+        base_prev, base_pred = p_val, p_val + 1
+    elif pred_s and pred_s.isdigit():
+        n_val = int(pred_s)
+        base_prev, base_pred = (n_val - 1 if n_val > 1 else n_val), n_val
+    else:
         return prev_s, pred_s
 
-    if prev_s and prev_s.isdigit():
-        p_val = int(prev_s) + (shift or 0)
-        if p_val <= 0:
-            p_val = int(prev_s)
-        return str(p_val), str(p_val + 1)
+    if any(tool_type.startswith(p) for p in EARLY_1_SESSION_PREFIXES):
+        base_pred = max(1, base_pred - 1)
 
-    if pred_s and pred_s.isdigit():
-        n_val = int(pred_s) + (shift or 0)
-        if n_val <= 1:
-            n_val = int(pred_s)
-        return str(n_val - 1), str(n_val)
-
-    return prev_s, pred_s
+    return str(base_prev), str(base_pred)
 
 
 async def fetch_api_data(api_url, tool_type):
     if not api_url:
         return None
+    is_bcr = tool_type.startswith("bcr")
     try:
-        async with httpx.AsyncClient(timeout=15.0) as client:
+        async with httpx.AsyncClient(timeout=15.0, follow_redirects=True) as client:
             r = await client.get(api_url)
             if r.status_code != 200:
                 return None
-            d = r.json()
-            raw_prev = d.get("phien_hien_tai") or d.get("Phien_Hien_tai") or d.get("phien_truoc")
-            raw_pred = d.get("Phien_du_doan") or d.get("phien_du_doan") or d.get("phien_ke_tiep")
-            prev_s, pred_s = _resolve_session_pair(raw_prev, raw_pred, shift=0)
-            live_kq = _normalize_kq(
-                d.get("ket_qua") or d.get("Ket_qua") or d.get("ket_qua_phien") or d.get("Du_doan_hien_tai")
+            raw = r.json()
+            if not isinstance(raw, dict):
+                return None
+
+            # Baccarat API trả về danh sách bàn trong mảng "predictions"
+            if tool_type.startswith("bcr_table_") and isinstance(raw.get("predictions"), list):
+                target_table = tool_type.split("bcr_table_", 1)[1].strip().upper()
+                item = None
+                for entry in raw["predictions"]:
+                    if isinstance(entry, dict) and str(entry.get("table", "")).strip().upper() == target_table:
+                        item = entry
+                        break
+                if not item:
+                    return None
+                raw_phien = _clean_session_code(item.get("phien"))
+                pred_phien = raw_phien
+                raw_dudoan = str(item.get("dudoan") or "").strip()
+                if raw_dudoan.upper() in ("CHỜ", "CHO", "WAIT", ""):
+                    pred_val = "CHỜ DỮ LIỆU"
+                else:
+                    pred_val = _normalize_outcome(raw_dudoan, is_baccarat=True)
+                rate_val = item.get("dotincay") or raw.get("do_tin_cay_trung_binh") or "80%"
+                if isinstance(rate_val, (int, float)):
+                    rate_val = f"{rate_val}%"
+                res_str = str(item.get("result") or "").strip()
+                last_char = res_str[-1] if res_str else None
+                live_kq = _normalize_outcome(last_char, is_baccarat=True) if last_char else None
+                prev_phien = str(int(raw_phien) - 1) if (raw_phien and raw_phien.isdigit() and int(raw_phien) > 1) else raw_phien
+                return {
+                    "game": f"BACCARAT BÀN {target_table}",
+                    "session": pred_phien,
+                    "pred": pred_val,
+                    "rate": str(rate_val),
+                    "live_phien": prev_phien,
+                    "live_kq": live_kq,
+                }
+
+            d = raw.get("data") if isinstance(raw.get("data"), dict) else raw
+            if not isinstance(d, dict):
+                return None
+
+            ai_pred = d.get("ai_prediction") if isinstance(d.get("ai_prediction"), dict) else {}
+            kq_truoc_obj = d.get("ket_qua_phien_truoc") if isinstance(d.get("ket_qua_phien_truoc"), dict) else {}
+
+            raw_prev = (
+                d.get("phien_hien_tai") or d.get("Phien_Hien_tai") or d.get("phien_truoc")
+                or d.get("phien") or d.get("Phien") or d.get("session") or d.get("id")
             )
-            api_history = _parse_api_history_items(d)
-            direct_50 = _extract_direct_50_counts(d)
+            raw_pred = (
+                d.get("Phien_du_doan") or d.get("phien_du_doan") or d.get("phien_ke_tiep")
+                or d.get("next_session") or d.get("next_phien")
+            )
+
+            # Nếu API (như Sunwin) trả "phien" là phiên đang chờ kết quả + "phien_truoc" là phiên đã ra
+            if d.get("phien") is not None and d.get("phien_truoc") is not None and not raw_pred:
+                p_cur = _clean_session_code(d.get("phien"))
+                p_old = _clean_session_code(d.get("phien_truoc"))
+                if p_cur and p_cur.isdigit() and p_old and p_old.isdigit() and int(p_cur) == int(p_old) + 1:
+                    raw_prev = p_old
+                    raw_pred = p_cur
+
+            prev_s, pred_s = _resolve_session_pair(raw_prev, raw_pred, tool_type=tool_type)
+
+            live_kq_raw = (
+                d.get("ket_qua") or d.get("Ket_qua") or d.get("ket_qua_phien")
+                or kq_truoc_obj.get("ket_qua") or kq_truoc_obj.get("ket_qua_nhan")
+                or d.get("result") or d.get("kq") or d.get("Du_doan_hien_tai")
+            )
+            live_kq = _normalize_outcome(live_kq_raw, is_baccarat=is_bcr)
+
+            pred_raw = (
+                d.get("Du_doan") or d.get("du_doan") or d.get("prediction")
+                or d.get("du_doan_tiep") or d.get("chon")
+                or ai_pred.get("du_doan") or ai_pred.get("du_doan_nhan") or ai_pred.get("chon")
+            )
+            pred_val = _normalize_outcome(pred_raw, is_baccarat=is_bcr)
+
+            rate_val = (
+                d.get("ty_le_thang") or d.get("Ty_le_thang") or d.get("ty_le")
+                or d.get("ti_le") or ai_pred.get("ti_le") or ai_pred.get("ty_le")
+                or d.get("accuracy") or d.get("win_rate") or "89.2%"
+            )
+            if isinstance(rate_val, (int, float)):
+                rate_val = f"{rate_val}%"
+
             return {
-                "game": tool_type.split("_")[0].upper(),
+                "game": _get_game_display_name(tool_type),
                 "session": pred_s,
-                "pred": _normalize_pred(d.get("Du_doan") or d.get("du_doan")),
-                "dice": (
-                    f"{d.get('Xuc_xac1')}-{d.get('Xuc_xac2')}-{d.get('Xuc_xac3')}"
-                    if d.get("Xuc_xac1") else None
-                ),
-                "total": d.get("Tong") or d.get("tong_diem"),
-                "rate": d.get("ty_le_thang", "89.2%"),
+                "pred": pred_val,
+                "rate": str(rate_val),
                 "live_phien": prev_s,
                 "live_kq": live_kq,
-                "api_history": api_history,
-                "direct_50": direct_50,
             }
     except Exception:
         return None
@@ -955,7 +874,7 @@ def _session_key(user_id, api_key):
 def stop_auto_session(user_id, api_key=None):
     prefix = f"{int(user_id)}:"
     keys_to_stop = []
-    for k, st in AUTO_SESSIONS.items():
+    for k in AUTO_SESSIONS.keys():
         if api_key:
             if k == _session_key(user_id, api_key):
                 keys_to_stop.append(k)
@@ -970,40 +889,22 @@ def stop_auto_session(user_id, api_key=None):
                 task.cancel()
 
 
-def build_auto_analysis_message(api_key, res, win_count, lose_count, total_50=0, last_status_text=None):
+def build_auto_analysis_message(api_key, res, status_history=None):
     g_icon = _game_emoji(api_key)
     t_icon = _table_emoji(api_key)
-    full_game_name = GAME_MAP_NAME.get(api_key, res.get("game") or api_key.upper())
-    prev_session = res.get("live_phien") or "-"
-    prev_result = res.get("live_kq") or "Đang chờ kết quả"
+    full_game_name = _get_game_display_name(api_key)
     pred_session = res.get("session") or "-"
-    pred_choice = _normalize_pred(res.get("pred")) or "-"
+    pred_choice = res.get("pred") or "-"
+    pred_badge = _format_baccarat_prediction(pred_choice, api_key=api_key)
     win_rate = res.get("rate") or "89.2%"
-    sample_n = total_50 if total_50 > 0 else (win_count + lose_count)
-    acc_pct = f"{(win_count / sample_n * 100):.1f}%" if sample_n > 0 else "0.0%"
 
-    lines = [
-        f"{g_icon} <b>BÀN CHƠI:</b> <b>{full_game_name}</b> {t_icon}",
-        f"{E_CAL} <b>PHIÊN TRƯỚC:</b> <code>#{prev_session}</code> — <b>{prev_result}</b>",
-        f"{E_PIN} <b>PHIÊN DỰ ĐOÁN:</b> <code>#{pred_session}</code> {E_FIRE}",
-    ]
-    if res.get("dice"):
-        lines.append(f"{E_DICE3D} <b>XÚC XẮC GẦN NHẤT:</b> <code>{res['dice']}</code>")
-    if res.get("total"):
-        lines.append(f"{E_PCT} <b>TỔNG ĐIỂM:</b> <code>{res['total']}</code>")
-    lines.append(f"{E_FIRE} <b>CHỐT CẦU:</b> <code>{pred_choice}</code> {E_CROWN}")
-    lines.append(f"{E_CASH} <b>TỈ LỆ THẮNG:</b> <code>{win_rate}</code>")
-    lines.append(
-        f"{E_MON} <b>THỐNG KÊ ({sample_n}/50 PHIÊN):</b> {E_WIN} <b>THẮNG:</b> <code>{win_count}</code> | {E_LOSE} <b>THUA:</b> <code>{lose_count}</code> (<code>{acc_pct}</code>)"
-    )
-    if last_status_text:
-        lines.append(last_status_text)
-
-    body = "\n".join(lines)
     return (
         f"{E_CROWN} <b>KẾT QUẢ PHÂN TÍCH AUTO</b> {E_FIRE}\n"
         f"━━━━━━━━━━━━━━━━━━━━\n"
-        f"{body}"
+        f"{g_icon} <b>BÀN CHƠI:</b> <b>{full_game_name}</b> {t_icon}\n"
+        f"{E_PIN} <b>PHIÊN CẦN DỰ ĐOÁN:</b> <code>#{pred_session}</code> {E_FIRE}\n"
+        f"{E_FIRE} <b>KẾT QUẢ DỰ ĐOÁN:</b> {pred_badge} {E_CROWN}\n"
+        f"{E_CASH} <b>TỈ LỆ:</b> <code>{win_rate}</code>"
     )
 
 
@@ -1027,59 +928,33 @@ async def _auto_loop_worker(bot, chat_id, message_id, user_id, api_key):
             if not st:
                 break
 
-            res = await fetch_api_data(API_URLS.get(api_key), api_key)
+            target_url = API_URLS["bcr_vh11"] if api_key.startswith("bcr_table_") else API_URLS.get(api_key)
+            res = await fetch_api_data(target_url, api_key)
             if not res:
                 await asyncio.sleep(3.5)
                 continue
 
-            win_50, lose_50, total_50 = sync_api_history_50(
-                api_key, api_items=res.get("api_history"), direct_counts=res.get("direct_50"),
-            )
-            st["win"] = win_50
-            st["lose"] = lose_50
-            st["total_50"] = total_50
-
             live_phien = res.get("live_phien")
             live_kq = res.get("live_kq")
             pred_session = res.get("session")
-            pred_choice = _normalize_pred(res.get("pred"))
+            pred_choice = res.get("pred")
 
-            has_api_50 = bool(res.get("api_history") or res.get("direct_50"))
-
-            if live_phien and live_kq:
-                record_result(api_key, live_phien, live_kq)
-                if not has_api_50:
-                    win_50, lose_50, total_50 = get_50_window_stats(api_key)
-                    st["win"] = win_50
-                    st["lose"] = lose_50
-                    st["total_50"] = total_50
-
-            settled_notice = st.get("last_status_text")
             active_phien = st.get("active_session")
             active_pred = st.get("active_pred")
+            settled_sessions = st.setdefault("settled_sessions", set())
+            status_history = st.setdefault("status_history", [])
 
             if (
-                active_phien and active_pred and live_phien == active_phien
-                and live_kq and live_kq != st.get("baseline_kq_for_active")
+                active_phien
+                and active_pred
+                and active_phien not in settled_sessions
+                and live_phien == active_phien
+                and live_kq
+                and live_kq != st.get("baseline_kq_for_active")
             ):
-                is_win = active_pred == live_kq.upper()
-                record_result(api_key, active_phien, live_kq, pred=active_pred)
-                if not has_api_50:
-                    win_50, lose_50, total_50 = get_50_window_stats(api_key)
-                    st["win"] = win_50
-                    st["lose"] = lose_50
-                    st["total_50"] = total_50
-                else:
-                    win_50 = st["win"]
-                    lose_50 = st["lose"]
-                    total_50 = st["total_50"]
-
-                if is_win:
-                    settled_notice = f"{E_WIN} <b>PHIÊN #{active_phien}: THẮNG</b> (Chốt <code>{active_pred}</code> / Ra <b>{live_kq}</b>)"
-                else:
-                    settled_notice = f"{E_LOSE} <b>PHIÊN #{active_phien}: THUA</b> (Chốt <code>{active_pred}</code> / Ra <b>{live_kq}</b>)"
-                st["last_status_text"] = settled_notice
-
+                is_win = str(active_pred).upper() == str(live_kq).upper()
+                status_history.append("ĐÚNG" if is_win else "SAI")
+                settled_sessions.add(active_phien)
                 st["active_session"] = None
                 st["active_pred"] = None
                 st["baseline_kq_for_active"] = None
@@ -1090,7 +965,6 @@ async def _auto_loop_worker(bot, chat_id, message_id, user_id, api_key):
                 st["active_session"] = pred_session
                 st["active_pred"] = pred_choice
                 st["baseline_kq_for_active"] = live_kq if live_phien == pred_session else None
-                record_result(api_key, pred_session, None, pred=pred_choice)
 
                 async with DATA_LOCK:
                     d_now = load_datakey()
@@ -1099,15 +973,15 @@ async def _auto_loop_worker(bot, chat_id, message_id, user_id, api_key):
                         u_rec["analysis_count"] = u_rec.get("analysis_count", 0) + 1
                         save_datakey(d_now)
 
-            msg_text = build_auto_analysis_message(
-                api_key, res, st.get("win", 0), st.get("lose", 0),
-                total_50=st.get("total_50", 0), last_status_text=settled_notice,
-            )
+            msg_text = build_auto_analysis_message(api_key, res, status_history)
             if msg_text != last_rendered:
                 try:
                     await bot.edit_message_text(
-                        chat_id=chat_id, message_id=message_id, text=msg_text,
-                        parse_mode="HTML", reply_markup=get_auto_keyboard(api_key),
+                        chat_id=chat_id,
+                        message_id=message_id,
+                        text=msg_text,
+                        parse_mode="HTML",
+                        reply_markup=get_auto_keyboard(api_key),
                     )
                     last_rendered = msg_text
                 except Exception:
@@ -1120,7 +994,6 @@ async def _auto_loop_worker(bot, chat_id, message_id, user_id, api_key):
         AUTO_SESSIONS.pop(s_key, None)
 
 
-# --- START COMMAND ---
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     if update.effective_chat and update.effective_chat.type != "private":
         return
@@ -1140,7 +1013,6 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     )
 
 
-# --- ADMIN COMMANDS ---
 async def handle_key_command(update: Update, context: ContextTypes.DEFAULT_TYPE):
     data = load_datakey()
     if not is_admin(update.effective_user.id, data):
@@ -1342,7 +1214,10 @@ def build_stats_text(data=None):
     if data is None:
         data = load_datakey()
     total_users = len(data.get("users", {}))
-    active_users = sum(1 for u in data.get("users", {}).values() if is_key_active(u, None, data))
+    active_users = sum(
+        1 for uid_k, u in data.get("users", {}).items()
+        if not is_admin(uid_k, data) and is_key_active(u, None, data)
+    )
     active_keys = sum(1 for k in data.get("keys", {}).values() if not k.get("used", False))
     used_keys = sum(1 for k in data.get("keys", {}).values() if k.get("used", False))
     pending_dep = sum(
@@ -1359,10 +1234,10 @@ def build_stats_text(data=None):
     return (
         f"{E_MON} <b>THỐNG KÊ HỆ THỐNG</b> {E_FIRE}\n"
         f"━━━━━━━━━━━━━━━━━━━━\n"
-        f"{E_CROWN} Chủ bot / Admin chính: <code>{ADMIN_ID}</code>\n"
-        f"{E_PARTY} Tổng Users: <code>{total_users}</code>\n"
-        f"{E_CROWN} Đang có VIP: <code>{active_users}</code>\n"
+        f"{E_CROWN} Chủ bot: <code>{ADMIN_ID}</code>\n"
         f"{E_GEAR} Admin phụ: <code>{sub_count}</code>\n"
+        f"{E_PARTY} Tổng Users: <code>{total_users}</code>\n"
+        f"{E_CROWN} Khách đang có VIP: <code>{active_users}</code>\n"
         f"{E_CHECK} Key đã dùng: <code>{used_keys}</code>\n"
         f"{E_GIFT} Key còn trống: <code>{active_keys}</code>\n"
         f"{E_SPIN} Đơn nạp chờ duyệt: <code>{pending_dep}</code>\n"
@@ -1371,85 +1246,26 @@ def build_stats_text(data=None):
     )
 
 
-async def build_check_game_report():
-    tasks = [fetch_api_data(url, gkey) for gkey, url in API_URLS.items()]
-    results = await asyncio.gather(*tasks, return_exceptions=True)
-
-    rows = []
-    for (gkey, _), res in zip(API_URLS.items(), results):
-        if isinstance(res, dict) and res:
-            w, l, total = sync_api_history_50(
-                gkey, api_items=res.get("api_history"), direct_counts=res.get("direct_50"),
-            )
-            online = True
-        else:
-            w, l, total = get_50_window_stats(gkey)
-            online = False
-        pct = (w / total * 100.0) if total > 0 else -1.0
-        rows.append({
-            "key": gkey,
-            "name": GAME_MAP_NAME.get(gkey, gkey.upper()),
-            "win": w,
-            "lose": l,
-            "total": total,
-            "pct": pct,
-            "online": online,
-        })
-
-    rows.sort(key=lambda r: (r["pct"], r["win"], -r["lose"]), reverse=True)
-
-    lines = [
-        f"{E_CROWN} <b>CHECK GAME — TOP CHUẨN 50 PHIÊN</b> {E_FIRE}",
-        "━━━━━━━━━━━━━━━━━━━━",
-    ]
-    valid_rows = [r for r in rows if r["total"] > 0]
-    if valid_rows:
-        best = valid_rows[0]
-        lines.append(
-            f"{E_PARTY} <b>ĐANG CHUẨN NHẤT:</b> <b>{best['name']}</b> — "
-            f"{E_WIN} <code>{best['win']}</code> Đúng / {E_LOSE} <code>{best['lose']}</code> Sai (<code>{best['pct']:.1f}%</code>)"
-        )
-        lines.append("━━━━━━━━━━━━━━━━━━━━")
-
-    for idx, r in enumerate(rows, 1):
-        g_icon = _game_emoji(r["key"])
-        t_icon = _table_emoji(r["key"])
-        if r["total"] > 0:
-            pct_str = f"{r['pct']:.1f}%"
-            stat_part = f"{E_WIN} <code>{r['win']}</code> Đúng | {E_LOSE} <code>{r['lose']}</code> Sai (<code>{pct_str}</code>)"
-        else:
-            status_tag = "Online — chưa có lịch sử 50p" if r["online"] else "API offline"
-            stat_part = f"{E_SPIN} <i>{status_tag}</i>"
-        crown_mark = f" {E_CROWN}" if idx == 1 and r["total"] > 0 else ""
-        lines.append(f"<b>{idx}.</b> {g_icon} <b>{r['name']}</b> {t_icon}{crown_mark}\n    {stat_part}")
-
-    return "\n".join(lines)
-
-
-# --- KEYBOARDS ---
 def get_main_inline_keyboard(user_id, data=None):
     kb = [
         [InlineKeyboardButton("Danh Sách Game VIP", callback_data="menu_games", api_kwargs=btn_icon("game"))],
         [
-            InlineKeyboardButton("Check Game (50p)", callback_data="user_checkgame", api_kwargs=btn_icon("fire")),
             InlineKeyboardButton("Hồ Sơ Cá Nhân", callback_data="menu_profile", api_kwargs=btn_icon("clip")),
+            InlineKeyboardButton("Kích Hoạt Key", callback_data="menu_activate", api_kwargs=btn_icon("crown")),
         ],
         [
             InlineKeyboardButton("Mua Gói Key VIP", callback_data="menu_buykey", api_kwargs=btn_icon("bag")),
             InlineKeyboardButton("Get Key Free 30p", callback_data="menu_freekey", api_kwargs=btn_icon("gift")),
         ],
         [
-            InlineKeyboardButton("Kích Hoạt Key", callback_data="menu_activate", api_kwargs=btn_icon("crown")),
             InlineKeyboardButton("Nạp Tiền Ví", callback_data="menu_deposit", api_kwargs=btn_icon("money")),
-        ],
-        [
             InlineKeyboardButton("Nhập Giftcode", callback_data="menu_giftcode", api_kwargs=btn_icon("party")),
-            InlineKeyboardButton("Lịch Sử Mua KEY", callback_data="menu_history", api_kwargs=btn_icon("calendar")),
         ],
         [
+            InlineKeyboardButton("Lịch Sử Mua KEY", callback_data="menu_history", api_kwargs=btn_icon("calendar")),
             InlineKeyboardButton("Hỗ Trợ Khác", callback_data="menu_support", api_kwargs=btn_icon("net")),
-            InlineKeyboardButton("Feedback Tool", callback_data="menu_feedback", api_kwargs=btn_icon("bell")),
         ],
+        [InlineKeyboardButton("Feedback Tool", callback_data="menu_feedback", api_kwargs=btn_icon("bell"))],
     ]
     if is_admin(user_id, data):
         kb.append([InlineKeyboardButton("ADMIN TOOLS QUẢN TRỊ", callback_data="admin_tools", api_kwargs=btn_icon("gear"))])
@@ -1459,20 +1275,20 @@ def get_main_inline_keyboard(user_id, data=None):
 def get_game_inline_keyboard():
     return InlineKeyboardMarkup([
         [
+            InlineKeyboardButton("789CLUB", callback_data="game_789CLUB", api_kwargs=btn_icon("club789")),
             InlineKeyboardButton("SUNWIN", callback_data="game_SUNWIN", api_kwargs=btn_icon("sunwin")),
-            InlineKeyboardButton("HITCLUB", callback_data="game_HITCLUB", api_kwargs=btn_icon("hitclub")),
         ],
         [
-            InlineKeyboardButton("B52 CLUB", callback_data="game_B52", api_kwargs=btn_icon("b52_logo")),
+            InlineKeyboardButton("HITCLUB", callback_data="game_HITCLUB", api_kwargs=btn_icon("hitclub")),
             InlineKeyboardButton("BETVIP", callback_data="game_BETVIP", api_kwargs=btn_icon("betvip_logo")),
         ],
         [
+            InlineKeyboardButton("B52 CLUB", callback_data="game_B52", api_kwargs=btn_icon("b52_logo")),
             InlineKeyboardButton("LC79", callback_data="game_LC79", api_kwargs=btn_icon("lc79_logo")),
-            InlineKeyboardButton("XOCDIA88", callback_data="game_XD88", api_kwargs=btn_icon("xd88_logo")),
         ],
         [
-            InlineKeyboardButton("GAME 68", callback_data="game_GAME68", api_kwargs=btn_icon("game68")),
-            InlineKeyboardButton("MAX789", callback_data="game_MAX789", api_kwargs=btn_icon("club789")),
+            InlineKeyboardButton("SUNHOT", callback_data="game_SUNHOT", api_kwargs=btn_icon("sunhot")),
+            InlineKeyboardButton("BACCARAT", callback_data="game_BACCARAT", api_kwargs=btn_icon("baccarat")),
         ],
         [InlineKeyboardButton("Quay Lại", callback_data="menu_back", api_kwargs=btn_icon("down"))],
     ])
@@ -1480,61 +1296,66 @@ def get_game_inline_keyboard():
 
 def get_sub_inline_keyboard(game):
     menus = {
-        "SUNWIN": [[InlineKeyboardButton("SUNWIN TÀI XỈU", callback_data="run_sun_tx", api_kwargs=btn_icon("table_tx"))]],
-        "HITCLUB": [[
-            InlineKeyboardButton("HIT TÀI XỈU", callback_data="run_hit_tx", api_kwargs=btn_icon("table_tx")),
-            InlineKeyboardButton("HIT MD5", callback_data="run_hit_md5", api_kwargs=btn_icon("table_md5")),
+        "789CLUB": [[
+            InlineKeyboardButton("789 TÀI XỈU", callback_data="run_789_tx", api_kwargs=btn_icon("table_tx")),
+            InlineKeyboardButton("789 SICBO", callback_data="run_789_sb", api_kwargs=btn_icon("table_sicbo")),
         ]],
-        "B52": [[
-            InlineKeyboardButton("B52 TÀI XỈU", callback_data="run_b52_tx", api_kwargs=btn_icon("table_tx")),
-            InlineKeyboardButton("B52 MD5", callback_data="run_b52_md5", api_kwargs=btn_icon("table_md5")),
+        "SUNWIN": [[
+            InlineKeyboardButton("SUNWIN TÀI XỈU", callback_data="run_sun_tx", api_kwargs=btn_icon("table_tx")),
+        ]],
+        "HITCLUB": [[
+            InlineKeyboardButton("HIT HŨ", callback_data="run_hit_hu", api_kwargs=btn_icon("table_tx")),
+            InlineKeyboardButton("HIT MD5", callback_data="run_hit_md5", api_kwargs=btn_icon("table_md5")),
         ]],
         "BETVIP": [[
             InlineKeyboardButton("BETVIP TÀI XỈU", callback_data="run_betvip_tx", api_kwargs=btn_icon("table_tx")),
             InlineKeyboardButton("BETVIP MD5", callback_data="run_betvip_md5", api_kwargs=btn_icon("table_md5")),
         ]],
+        "B52": [[
+            InlineKeyboardButton("B52 TÀI XỈU", callback_data="run_b52_tx", api_kwargs=btn_icon("table_tx")),
+            InlineKeyboardButton("B52 SICBO", callback_data="run_b52_sb", api_kwargs=btn_icon("table_sicbo")),
+        ]],
         "LC79": [[
-            InlineKeyboardButton("LC79 TÀI XỈU", callback_data="run_lc79_tx", api_kwargs=btn_icon("table_tx")),
+            InlineKeyboardButton("LC79 HŨ", callback_data="run_lc79_hu", api_kwargs=btn_icon("table_tx")),
             InlineKeyboardButton("LC79 MD5", callback_data="run_lc79_md5", api_kwargs=btn_icon("table_md5")),
         ]],
-        "XD88": [[
-            InlineKeyboardButton("XD88 TÀI XỈU", callback_data="run_xd88_tx", api_kwargs=btn_icon("table_tx")),
-            InlineKeyboardButton("XD88 MD5", callback_data="run_xd88_md5", api_kwargs=btn_icon("table_md5")),
+        "SUNHOT": [[
+            InlineKeyboardButton("SUNHOT TÀI XỈU", callback_data="run_sunhot_tx", api_kwargs=btn_icon("table_tx")),
         ]],
-        "GAME68": [[
-            InlineKeyboardButton("68 HŨ", callback_data="run_g68_hu", api_kwargs=btn_icon("table_tx")),
-            InlineKeyboardButton("68 MD5", callback_data="run_g68_md5", api_kwargs=btn_icon("table_md5")),
-        ]],
-        "MAX789": [[
-            InlineKeyboardButton("MAX789 TÀI XỈU", callback_data="run_max789_tx", api_kwargs=btn_icon("table_tx")),
-            InlineKeyboardButton("MAX789 MD5", callback_data="run_max789_md5", api_kwargs=btn_icon("table_md5")),
-        ]],
+        "BACCARAT": [
+            [
+                InlineKeyboardButton(f"Bàn {tbl}", callback_data=f"run_bcr_table_{tbl}", api_kwargs=btn_icon("baccarat"))
+                for tbl in BACCARAT_TABLES[i : i + 3]
+            ]
+            for i in range(0, len(BACCARAT_TABLES), 3)
+        ],
     }
     kb = [row[:] for row in menus.get(game, [])]
     kb.append([InlineKeyboardButton("Quay Lại", callback_data="menu_games", api_kwargs=btn_icon("down"))])
     return InlineKeyboardMarkup(kb)
 
 
-def get_admin_inline_keyboard():
-    return InlineKeyboardMarkup([
+def get_admin_inline_keyboard(is_bot_owner=False):
+    kb = [
         [
             InlineKeyboardButton("Tạo Giftcode", callback_data="admin_giftcode", api_kwargs=btn_icon("gift")),
             InlineKeyboardButton("Tạo Key VIP", callback_data="admin_createkey", api_kwargs=btn_icon("crown")),
         ],
         [
-            InlineKeyboardButton("Check Game (50p)", callback_data="admin_checkgame", api_kwargs=btn_icon("fire")),
-            InlineKeyboardButton("Thống Kê", callback_data="admin_stats", api_kwargs=btn_icon("monitor")),
+            InlineKeyboardButton("Thống Kê Hệ Thống", callback_data="admin_stats", api_kwargs=btn_icon("monitor")),
+            InlineKeyboardButton("Broadcast User", callback_data="admin_broadcast", api_kwargs=btn_icon("mega")),
         ],
         [
-            InlineKeyboardButton("Broadcast", callback_data="admin_broadcast", api_kwargs=btn_icon("mega")),
-            InlineKeyboardButton("Đơn Nạp Chờ", callback_data="admin_deposits", api_kwargs=btn_icon("money")),
-        ],
-        [
+            InlineKeyboardButton("Đơn Nạp Chờ Duyệt", callback_data="admin_deposits", api_kwargs=btn_icon("money")),
             InlineKeyboardButton("Danh Sách User", callback_data="admin_users", api_kwargs=btn_icon("clip")),
-            InlineKeyboardButton("Add / Xóa Admin Phụ", callback_data="admin_manage_sub", api_kwargs=btn_icon("gear")),
         ],
-        [InlineKeyboardButton("Quay Lại", callback_data="menu_back", api_kwargs=btn_icon("down"))],
-    ])
+    ]
+    if is_bot_owner:
+        kb.append([
+            InlineKeyboardButton("Quản Lý Admin Phụ", callback_data="admin_manage_sub", api_kwargs=btn_icon("gear")),
+        ])
+    kb.append([InlineKeyboardButton("Quay Lại", callback_data="menu_back", api_kwargs=btn_icon("down"))])
+    return InlineKeyboardMarkup(kb)
 
 
 def get_back_keyboard(target="menu_back", label="Quay Lại"):
@@ -1676,7 +1497,7 @@ async def handle_admin_freekey_callback(update, context, action, req_id):
     async with DATA_LOCK:
         data = load_datakey()
         if not is_admin(reviewer_id, data):
-            return await q.answer("Chỉ Admin mới có quyền duyệt!", show_alert=True)
+            return await q.answer("Chỉ Chủ Bot / Admin mới có quyền duyệt!", show_alert=True)
 
         req_key = str(req_id)
         req = data.get("free_key_requests", {}).get(req_key)
@@ -1990,7 +1811,6 @@ def _memo_matches_desc(memo, desc):
 
 
 async def scan_bank_and_approve(bot, target_req_id=None):
-    """Quét APIBANK_URL và duyệt đơn ngay khi khớp đúng nội dung + số tiền."""
     if not APIBANK_URL:
         return None, "Chưa cấu hình APIBANK_URL."
     try:
@@ -2008,11 +1828,10 @@ async def scan_bank_and_approve(bot, target_req_id=None):
         payload = r.json()
     except Exception as e:
         logging.warning("APIBANK_URL invalid JSON (%s): %s", e, r.text[:300])
-        return None, f"API Bank không trả JSON hợp lệ."
+        return None, "API Bank không trả JSON hợp lệ."
 
     txs = _extract_bank_transactions(payload)
     if not txs:
-        logging.info("APIBANK_URL returned 0 tx items. Raw snippet: %s", str(payload)[:400])
         return None, "Chưa thấy giao dịch nào từ API Bank."
 
     async with DATA_LOCK:
@@ -2057,7 +1876,6 @@ async def scan_bank_and_approve(bot, target_req_id=None):
                 memo = str(req_v.get("memo") or f"FZ{req_k}").upper()
                 expected_amt = int(req_v.get("expected_amount", 0))
 
-                # Chỉ bỏ qua tx_id đã dùng nếu đơn đó không còn pending
                 if tx_id in processed_set and req_v.get("status") != "pending":
                     continue
 
@@ -2074,14 +1892,6 @@ async def scan_bank_and_approve(bot, target_req_id=None):
             if t_v:
                 memo = str(t_v.get("memo") or f"FZ{target_req_id}").upper()
                 exp_a = int(t_v.get("expected_amount", 0))
-                sample_txs = [
-                    f"{_extract_tx_amount(x):,}đ | {_extract_tx_description(x)[:35]}"
-                    for x in txs[:3]
-                ]
-                logging.info(
-                    "No match for req #%s (memo=%s, amt=%s). Sample bank txs: %s",
-                    target_req_id, memo, exp_a, sample_txs,
-                )
                 return None, f"Chưa thấy giao dịch đúng nội dung {memo} và số tiền {exp_a:,}đ."
 
     return None, "Chưa có giao dịch khớp nội dung và số tiền."
@@ -2198,7 +2008,7 @@ async def handle_admin_deposit_callback(update, context, action, req_id):
     async with DATA_LOCK:
         data = load_datakey()
         if not is_admin(reviewer_id, data):
-            return await q.answer("Chỉ Admin mới có quyền duyệt!", show_alert=True)
+            return await q.answer("Chỉ Chủ Bot / Admin mới có quyền duyệt!", show_alert=True)
 
         req_key = str(req_id)
         req = data.get("deposit_requests", {}).get(req_key)
@@ -2270,7 +2080,8 @@ async def handle_approve_amount(update, context):
         f"{E_PIN} Khách: <code>{req['user_id']}</code>\n"
         f"{E_MONEY} Cộng: <code>+{amount:,}đ</code>\n"
         f"{E_CASH} Số dư mới: <code>{info:,}đ</code>",
-        parse_mode="HTML", reply_markup=get_admin_inline_keyboard(),
+        parse_mode="HTML",
+        reply_markup=get_admin_inline_keyboard(is_bot_owner=is_owner(update.effective_user.id, data)),
     )
 
 
@@ -2361,7 +2172,6 @@ def _schedule_album_debounce(context, chat_id, user, uid_str, group_key, mode):
     MEDIA_GROUP_TIMERS[group_key] = asyncio.create_task(_worker())
 
 
-# --- HANDLE PHOTO MESSAGE ---
 async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE):
     if update.effective_chat and update.effective_chat.type != "private":
         return
@@ -2435,7 +2245,6 @@ async def handle_photo(update: Update, context: ContextTypes.DEFAULT_TYPE):
     )
 
 
-# --- HANDLE TEXT INPUT ---
 async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     if update.effective_chat and update.effective_chat.type != "private":
         return
@@ -2473,14 +2282,18 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     if context.user_data.get("waiting_sub_admin"):
         context.user_data.pop("waiting_sub_admin", None)
-        if not is_admin(uid, data):
-            return
+        if not is_owner(uid, data):
+            return await update.message.reply_text(
+                f"{E_CROSS} Chỉ <b>Chủ Bot</b> mới có quyền thêm hoặc gỡ Admin phụ.",
+                parse_mode="HTML",
+                reply_markup=get_admin_inline_keyboard(is_bot_owner=False),
+            )
         try:
             target_id = int(msg)
             if target_id == int(ADMIN_ID):
                 return await update.message.reply_text(
-                    f"{E_ALERT} ID <code>{ADMIN_ID}</code> là Chủ Bot / Admin chính.",
-                    parse_mode="HTML", reply_markup=get_admin_inline_keyboard(),
+                    f"{E_ALERT} ID <code>{ADMIN_ID}</code> là <b>Chủ Bot</b>, không thể chỉnh sửa.",
+                    parse_mode="HTML", reply_markup=get_admin_inline_keyboard(is_bot_owner=True),
                 )
             sub_list = [int(x) for x in data.get("sub_admins", []) if int(x) != int(ADMIN_ID)]
             if target_id in sub_list:
@@ -2494,7 +2307,7 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
                 save_datakey(data)
                 status_text = f"{E_CHECK} Đã thêm Admin phụ ID <code>{target_id}</code>."
             return await update.message.reply_text(
-                status_text, parse_mode="HTML", reply_markup=get_admin_inline_keyboard(),
+                status_text, parse_mode="HTML", reply_markup=get_admin_inline_keyboard(is_bot_owner=True),
             )
         except ValueError:
             return await update.message.reply_text(
@@ -2519,7 +2332,7 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
                 f"{E_GIFT} <b>TẠO GIFTCODE THÀNH CÔNG</b> {E_PARTY}\n"
                 f"{E_MONEY} Giá trị: <code>{amount:,}đ</code>\n"
                 f"{E_PIN} Mã: <code>{code}</code>",
-                parse_mode="HTML", reply_markup=get_admin_inline_keyboard(),
+                parse_mode="HTML", reply_markup=get_admin_inline_keyboard(is_bot_owner=is_owner(uid, data)),
             )
         except ValueError:
             await update.message.reply_text(f"{E_CROSS} Nhập số tiền hợp lệ.", parse_mode="HTML")
@@ -2693,7 +2506,7 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
             f"{E_PIN} Key: <code>{key}</code>\n"
             f"{E_CAL} Thời hạn: <code>{duration_label}</code>\n"
             f"{E_MON} Thiết bị tối đa: <code>{max_devices}</code>",
-            parse_mode="HTML", reply_markup=get_admin_inline_keyboard(),
+            parse_mode="HTML", reply_markup=get_admin_inline_keyboard(is_bot_owner=is_owner(uid, data)),
         )
 
     if context.user_data.get("waiting_broadcast"):
@@ -2722,12 +2535,11 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
                 f"{E_CHECK} Thành công: <code>{sent_count}</code>\n"
                 f"{E_CROSS} Thất bại: <code>{failed}</code>"
             ),
-            parse_mode="HTML", reply_markup=get_admin_inline_keyboard(),
+            parse_mode="HTML", reply_markup=get_admin_inline_keyboard(is_bot_owner=is_owner(uid, data)),
         )
         return
 
 
-# --- CALLBACK ROUTER ---
 async def callback_query_handler(update: Update, context: ContextTypes.DEFAULT_TYPE):
     q = update.callback_query
     data_tag = q.data
@@ -2758,12 +2570,10 @@ async def callback_query_handler(update: Update, context: ContextTypes.DEFAULT_T
     if data_tag.startswith("stop_auto:"):
         target_api = data_tag.split(":", 1)[1]
         stop_auto_session(user.id, target_api)
-        g_name = GAME_MAP_NAME.get(target_api, target_api.upper())
-        w50, l50, t50 = get_50_window_stats(target_api, data)
+        g_name = _get_game_display_name(target_api)
         return await safe_edit_or_send(
             q,
-            f"{E_CROSS} <b>ĐÃ TẮT AUTO BÀN {g_name}</b> {E_GAME}\n"
-            f"{E_MON} Thống kê ({t50}/50 phiên): {E_WIN} <b>{w50} THẮNG</b> | {E_LOSE} <b>{l50} THUA</b>",
+            f"{E_CROSS} <b>ĐÃ TẮT AUTO BÀN {g_name}</b> {E_GAME}",
             reply_markup=get_main_inline_keyboard(user.id, data),
         )
 
@@ -2818,15 +2628,6 @@ async def callback_query_handler(update: Update, context: ContextTypes.DEFAULT_T
             return await handle_admin_deposit_callback(update, context, "no", req_id)
         return
 
-    if data_tag == "user_checkgame":
-        await safe_edit_or_send(q, f"{E_SPIN} <b>ĐANG QUÉT DỮ LIỆU 50 PHIÊN TOÀN BỘ GAME...</b> {E_FIRE}")
-        report_text = await build_check_game_report()
-        kb = InlineKeyboardMarkup([
-            [InlineKeyboardButton("Làm Mới Check Game", callback_data="user_checkgame", api_kwargs=btn_icon("fire"))],
-            [InlineKeyboardButton("Quay Lại", callback_data="menu_back", api_kwargs=btn_icon("down"))],
-        ])
-        return await safe_edit_or_send(q, report_text, reply_markup=kb)
-
     if data_tag == "menu_freekey":
         allowed, next_dt = can_claim_free_key(uid, data)
         if not allowed:
@@ -2860,35 +2661,43 @@ async def callback_query_handler(update: Update, context: ContextTypes.DEFAULT_T
         return await safe_edit_or_send(
             q,
             f"{E_GAME} <b>CHỌN GAME ĐỂ SOI CẦU</b> {E_FIRE}\n"
-            f"{E_BELL} <i>Chọn cổng game có API real-time bên dưới.</i>",
+            f"{E_BELL} <i>Chọn cổng game real-time bên dưới.</i>",
             reply_markup=get_game_inline_keyboard(),
         )
 
     if data_tag.startswith("game_"):
-        game = data_tag.split("_")[1]
+        game = data_tag.split("_", 1)[1]
         game_icons = {
-            "SUNWIN": E_SUNWIN, "HITCLUB": E_HITCLUB, "B52": E_B52, "BETVIP": E_BETVIP,
-            "LC79": E_LC79, "XD88": E_XD88, "GAME68": E_GAME68, "MAX789": E_MAX789,
+            "789CLUB": E_789,
+            "SUNWIN": E_SUNWIN,
+            "HITCLUB": E_HITCLUB,
+            "BETVIP": E_BETVIP,
+            "B52": E_B52,
+            "LC79": E_LC79,
+            "SUNHOT": E_SUNHOT,
+            "BACCARAT": E_BACCARAT,
         }
         g_icon = game_icons.get(game, E_GAME)
         return await safe_edit_or_send(
             q,
             f"{g_icon} <b>CHỌN BÀN CHƠI {game}</b> {E_TABLE_TX}\n"
-            f"{E_GAME} <i>Chọn bàn để tự động chạy soi cầu từng phiên.</i>",
+            f"{E_GAME} <i>Chọn bàn để tự động chạy dự đoán từng phiên.</i>",
             reply_markup=get_sub_inline_keyboard(game),
         )
 
     if data_tag == "menu_profile":
-        exp_line = f"{E_SPIN} <b>KEY VIP:</b> Chưa kích hoạt"
-        if is_key_active(u, user.id, data):
-            if is_admin(user.id, data) and not u.get("key_expires"):
-                role_label = "CHỦ BOT / ADMIN CHÍNH" if int(user.id) == int(ADMIN_ID) else "ADMIN PHỤ"
-                exp_line = f"{E_CROWN} <b>KEY VIP:</b> {role_label} VĨNH VIỄN"
-            else:
-                exp = parse_hanoi_time(u["key_expires"])
-                exp_line = f"{E_CROWN} <b>KEY VIP:</b> Tới <code>{exp.strftime('%d/%m/%Y %H:%M')}</code>"
+        role_title = get_role_label(user.id, u, data)
+        if is_owner(user.id, data):
+            exp_line = f"{E_CROWN} <b>Quyền VIP:</b> <b>CHỦ BOT — VĨNH VIỄN</b>"
+        elif is_admin(user.id, data):
+            exp_line = f"{E_GEAR} <b>Quyền VIP:</b> <b>ADMIN PHỤ — VĨNH VIỄN</b>"
+        elif is_key_active(u, user.id, data):
+            exp = parse_hanoi_time(u["key_expires"])
+            exp_line = f"{E_CROWN} <b>KEY VIP:</b> Tới <code>{exp.strftime('%d/%m/%Y %H:%M')}</code>"
         elif u.get("key_expires"):
             exp_line = f"{E_CROSS} <b>KEY VIP:</b> Đã hết hạn"
+        else:
+            exp_line = f"{E_SPIN} <b>KEY VIP:</b> Chưa kích hoạt"
 
         jd = parse_hanoi_time(u.get("join_date"))
         join_str = jd.strftime("%d/%m/%Y") if jd else "—"
@@ -2898,6 +2707,7 @@ async def callback_query_handler(update: Update, context: ContextTypes.DEFAULT_T
             f"{E_PARTY} <b>Tên:</b> <b>{user.first_name or 'Vô Danh'}</b>\n"
             f"{E_PIN} <b>ID:</b> <code>{uid}</code>\n"
             f"{E_CLIP} <b>Nick:</b> @{user.username if user.username else 'Không có'}\n"
+            f"{E_CROWN} <b>Chức vụ:</b> <b>{role_title}</b>\n"
             f"{E_CAL} <b>Tham gia:</b> <code>{join_str}</code>\n"
             f"{E_MONEY} <b>Số dư ví:</b> <code>{u.get('balance', 0):,}đ</code> {E_CASH}\n"
             f"{exp_line}"
@@ -3056,23 +2866,14 @@ async def callback_query_handler(update: Update, context: ContextTypes.DEFAULT_T
     if data_tag == "admin_tools":
         if not is_admin(user.id, data):
             return
+        owner_flag = is_owner(user.id, data)
+        panel_title = "BẢNG QUẢN TRỊ CHỦ BOT" if owner_flag else "BẢNG QUẢN TRỊ ADMIN PHỤ"
         return await safe_edit_or_send(
             q,
-            f"{E_GEAR} <b>ADMIN TOOLS QUẢN TRỊ</b> {E_CROWN}\n"
-            f"{E_BELL} <i>Chọn chức năng bên dưới.</i>",
-            reply_markup=get_admin_inline_keyboard(),
+            f"{E_GEAR} <b>{panel_title}</b> {E_CROWN}\n"
+            f"{E_BELL} <i>Chọn chức năng quản lý bên dưới.</i>",
+            reply_markup=get_admin_inline_keyboard(is_bot_owner=owner_flag),
         )
-
-    if data_tag == "admin_checkgame":
-        if not is_admin(user.id, data):
-            return
-        await safe_edit_or_send(q, f"{E_SPIN} <b>ĐANG QUÉT DỮ LIỆU 50 PHIÊN TOÀN BỘ GAME...</b> {E_FIRE}")
-        report_text = await build_check_game_report()
-        kb = InlineKeyboardMarkup([
-            [InlineKeyboardButton("Làm Mới Check Game", callback_data="admin_checkgame", api_kwargs=btn_icon("fire"))],
-            [InlineKeyboardButton("Quay Lại Admin", callback_data="admin_tools", api_kwargs=btn_icon("down"))],
-        ])
-        return await safe_edit_or_send(q, report_text, reply_markup=kb)
 
     if data_tag == "admin_giftcode":
         if not is_admin(user.id, data):
@@ -3119,13 +2920,17 @@ async def callback_query_handler(update: Update, context: ContextTypes.DEFAULT_T
         )
 
     if data_tag == "admin_manage_sub":
-        if not is_admin(user.id, data):
-            return
+        if not is_owner(user.id, data):
+            return await q.answer("Chỉ Chủ Bot mới có quyền quản lý Admin phụ!", show_alert=True)
         context.user_data["waiting_sub_admin"] = True
+        subs = [str(x) for x in data.get("sub_admins", []) if int(x) != int(ADMIN_ID)]
+        sub_list_txt = ", ".join(f"<code>{x}</code>" for x in subs) if subs else "<i>Chưa có</i>"
         return await safe_edit_or_send(
             q,
-            f"{E_GEAR} <b>THÊM / XÓA ADMIN PHỤ</b> {E_CROWN}\n"
-            f"{E_PIN} Nhập ID Telegram cần thêm hoặc xóa:",
+            f"{E_GEAR} <b>QUẢN LÝ ADMIN PHỤ (CHỦ BOT)</b> {E_CROWN}\n"
+            f"━━━━━━━━━━━━━━━━━━━━\n"
+            f"{E_CLIP} Danh sách Admin phụ hiện tại: {sub_list_txt}\n"
+            f"{E_PIN} Nhập <b>ID Telegram</b> cần thêm (hoặc nhập ID đang có để gỡ):",
             reply_markup=get_back_keyboard("admin_tools", "Quay Lại Admin"),
         )
 
@@ -3134,11 +2939,11 @@ async def callback_query_handler(update: Update, context: ContextTypes.DEFAULT_T
             return
         users = data.get("users", {})
         lines = [f"{E_CLIP} <b>DANH SÁCH USER ({len(users)})</b>", "━━━━━━━━━━━━━━━━━━━━"]
-        for i, (k, v) in enumerate(list(users.items())[-30:], 1):
-            if v.get("is_owner"):
-                continue
-            active = "✅" if is_key_active(v, None, data) else "❌"
-            lines.append(f"{i}. {active} <code>{k}</code> — {v.get('first_name', 'N/A')}")
+        idx_cnt = 0
+        for k, v in list(users.items())[-30:]:
+            idx_cnt += 1
+            role_tag = get_role_label(k, v, data)
+            lines.append(f"{idx_cnt}. <b>[{role_tag}]</b> <code>{k}</code> — {v.get('first_name', 'N/A')}")
         return await safe_edit_or_send(
             q, "\n".join(lines), reply_markup=get_back_keyboard("admin_tools", "Quay Lại Admin"),
         )
@@ -3157,14 +2962,16 @@ async def callback_query_handler(update: Update, context: ContextTypes.DEFAULT_T
             )
         lines = [f"{E_MONEY} <b>ĐƠN NẠP CHỜ DUYỆT ({len(pending)})</b>", "━━━━━━━━━━━━━━━━━━━━"]
         for k, r in pending[-20:]:
-            lines.append(f"#{k} — <code>{r['user_id']}</code> ({r.get('status')})")
+            amt_txt = f"{int(r.get('expected_amount', 0)):,}đ"
+            lines.append(f"#{k} — <code>{r['user_id']}</code> | <code>{amt_txt}</code> ({r.get('status')})")
         return await safe_edit_or_send(
             q, "\n".join(lines), reply_markup=get_back_keyboard("admin_tools", "Quay Lại Admin"),
         )
 
     if data_tag.startswith("run_"):
         api_key = data_tag.split("run_", 1)[1]
-        if api_key not in API_URLS:
+        is_bcr_tbl = api_key.startswith("bcr_table_") and api_key.split("bcr_table_", 1)[1].upper() in BACCARAT_TABLES
+        if api_key not in API_URLS and not is_bcr_tbl:
             return
         if not is_key_active(u, user.id, data):
             return await safe_edit_or_send(
@@ -3176,18 +2983,21 @@ async def callback_query_handler(update: Update, context: ContextTypes.DEFAULT_T
 
         stop_auto_session(user.id, api_key)
         s_key = _session_key(user.id, api_key)
-        w50, l50, t50 = get_50_window_stats(api_key, data)
         placeholder = await safe_edit_or_send(
             q,
             f"{E_SPIN} <b>ĐANG KHỞI TẠO AUTO...</b> {E_GAME}\n"
-            f"{E_BELL} Bàn: <b>{GAME_MAP_NAME.get(api_key, api_key.upper())}</b>",
+            f"{E_BELL} Bàn: <b>{_get_game_display_name(api_key)}</b>",
         )
         if not placeholder:
             return
         AUTO_SESSIONS[s_key] = {
-            "task": None, "win": w50, "lose": l50, "total_50": t50,
-            "active_session": None, "active_pred": None,
-            "baseline_kq_for_active": None, "last_pred_sig": None, "last_status_text": None,
+            "task": None,
+            "status_history": [],
+            "settled_sessions": set(),
+            "active_session": None,
+            "active_pred": None,
+            "baseline_kq_for_active": None,
+            "last_pred_sig": None,
         }
         task = asyncio.create_task(
             _auto_loop_worker(context.bot, placeholder.chat_id, placeholder.message_id, user.id, api_key)
